@@ -1,0 +1,57 @@
+[handleMsg]:  {
+  key: {
+    remoteJid: '5217221157254@s.whatsapp.net',
+    fromMe: false,
+    id: 'FFF29D9BB6BDF4F3BF543DC50D5BCE4D',
+    participant: undefined
+  },
+  messageTimestamp: 1756944121,
+  pushName: '⠀',
+  broadcast: false,
+  message: Message {
+    conversation: 'Servicio Inicial',
+    messageContextInfo: MessageContextInfo {
+      deviceListMetadata: [DeviceListMetadata],
+      deviceListMetadataVersion: 2,
+      messageSecret: [Uint8Array]
+    }
+  },
+  body: 'Servicio Inicial',
+  from: '5217221157254'
+}
+[QUEUE_SE_ENVIO]:  {
+  ref: 'ans_ce9f981e-c929-4c04-a7c7-e0c8c6eb170a',
+  keyword: 'key_8a98bd22-e179-4e7f-99b3-0bbc2f6e3246',
+  answer: 'Hola bienvenido a el Flujo de Servicios',
+  options: {
+    media: null,
+    buttons: [],
+    capture: false,
+    child: null,
+    delay: 0,
+    idle: null,
+    ref: null,
+    nested: [],
+    keyword: {},
+    callback: false
+  },
+  refSerialize: '89c7deb5dcd57df07fcd40a9b39f51e9'
+}
+[QUEUE_SE_ENVIO]:  {
+  ref: 'ans_f8dbf5c8-627e-4e87-81af-3362e4b7cdbc',
+  keyword: 'ans_ce9f981e-c929-4c04-a7c7-e0c8c6eb170a',
+  answer: 'Nombre del Operador',
+  options: {
+    media: null,
+    buttons: [],
+    capture: true,
+    child: null,
+    delay: 0,
+    idle: null,
+    ref: null,
+    nested: [],
+    keyword: {},
+    callback: true
+  },
+  refSerialize: '5a51b48ed5313468a8490305c4fee11a'
+}

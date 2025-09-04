@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "chatbotsheets-470706",
+  "private_key_id": "ef9fd77963a6908736f14ba0199c18f6e6084612",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCONllhXTfxL1F0\nQj87kMHBMUzGMjVg4hFqEYuvnp9nQru4Pcik1IZFWMG+V9lNbhT4PpXdDrqakMHb\n8Ox5os1ov78u/0I10hJqRxDhb8Rs96R7d+cDh7DkS/4u3ufa1JNuZTi87NzFdnvj\nsExCRaa01dEKfOA7unR7YEf1id4XL9IaoxYFW+TuuD2Fiz15r1aG57fspqarkcat\n9LSP8eFxsfAghvirEjTm7PbWc9RDx00Aw9UcGpn1tmAvJgagagYuQhOX52PbMchC\nIOYXh4i01G5YB2QVtgRw5rMZPltGPyrrP6vA7alJIHp6QNNZJvuVsYNnkWy394hg\nZ4zUbWGvAgMBAAECggEAPRI58AYIMBsR78tDPGE906lIPxTwt1peAB7ozdJgwgd2\ndfiSYbaissUa7pLrTsUnXDQER5o7qIThu4ILC3FOpN0zTQtxc4tzPRCnvygwQltW\n1272Vh2/aUr5LUesad1AMvhlFTzi0im/qlfbZ9phbOcljktyQDQiMZl3TYqXRX0v\nuJiIJtH3K8ugXs/18Rlo67f41Q1qWy2/CStRdL013dUw8RTY9mVOGHvVK31J4ide\nMSn8iNaQyhT2dieZvuvk5E2t6JZTBwFB2GtMjy4nUeGlpOBQM+JJq/BIvRAO3mam\nw70GSVqQCPf1jZEJjKDHo3B0FbUuMP4brfPkg02ugQKBgQDIfGKgbxleAa1lxO2Y\npMSD+iBVWmGeN9miBibrkw1isaW76EA2j2PAAGZk4NoPE5qY65PPh9R5gP5iuKkg\n0qoh0AsuJzz/OKiTVY3df3WPMC/wXQa/sxGpz5JLg5rMRSUKQd8umwaEaxg8G2MT\ny8+6h/7q0WAM5E4wiiCw6yNv2wKBgQC1lzDhSlfLNAoBIrRzMaFha7vYoQ7AxQA8\nmzGG6dbdGnij73SC17s5GtQpsCgzzTKq1hh3N9Rf537J/LDa+YFGv9i2qmfG5Zbz\nx+zI5iBS4K+hSWSUe8wboPK045EcxYbxRHwx/incNkzzXl6hJ/P1ezas5+aIYCN6\np//1wF93vQKBgHHE1BsCsLx96y4jMEk8xx+1ov+MiHTGcMPXBeMM0b293bTiOP49\nJHfiQjjguB1yHHrGxFwyUkqY/sJ6088CfPUvIAkSzzRtrIvfMuAM4mNdDvcxcxD5\nxv48AmLDzeY5HqnRc5r48hvWwivpxrGHKNxLLEeIhR8Lt6sn1yFObg+dAoGBAIxW\nuW8TvoALysOP57ezHo6k7TsBVd6DIai1I/SpWeXs5FmF4RyRz17Vriw9uQQ3zLWc\n2rGgUyB/T0yZXrEM7O0ZrUmWrrdXjm7/Dq9AsrB6dyGGEBZ1Cow7ufc0fFypB54E\nmJsmW4GV8aiQQT/5GaCZReshGdhBvIm5tqZdsypdAoGAX+UtrBl4Pe/8LDuaEe4c\nOQwQ8WH/A6njtydc5hMjM24DeoZBnQEa2yuP5guTEAXuGGH/OeqtOc/aHINNnSlb\nCrFpLu5OU9KEVGVM5Ya0MUdooK6yjEy88VxsPvAxuM0YuyCwsaA4cfWHOpgn/P8o\nMbI7ymZaV3nUrtDvwC68wM0=\n-----END PRIVATE KEY-----\n",
+  "client_email": "sheetsserviceacc@chatbotsheets-470706.iam.gserviceaccount.com",
+  "client_id": "115058859544242042828",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/sheetsserviceacc%40chatbotsheets-470706.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
